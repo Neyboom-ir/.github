@@ -22,5 +22,5 @@ Stay connected with Neyboom and follow our latest updates:
 ---
 
 <p align="center">
-&#x20; <b>Neyboom — The Future of Residential Building Management.\</b>
+&#x20; <b>Neyboom — The Future of Residential Building Management.</b>
 </p>
